@@ -13,13 +13,13 @@
     float: none;
     
 }
-/* Style the entire page background */
+
 body {
     background-color: #ffffff;
     font-family: sans-serif;
 }
 
-/* Style the custom card layout class */
+
 .card {
     background-color: white;
     padding: 20px;
@@ -29,7 +29,7 @@ body {
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
 
-/* Style the text elements */
+
 h1 {
     color: #1a73e8;
     text-align: center;
